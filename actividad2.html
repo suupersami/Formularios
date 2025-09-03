@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actividad 2</title>
+</head>
+
+<body>
+    <h1>
+        Actividad 2: Formulario de Reserva
+
+    </h1>
+    <h2>
+        Un hotel necesita un formulario para reservas. Debe incluir:
+
+        Fecha de llegada
+        Fecha de salida
+        Número de huéspedes
+        Tipo de habitación (Individual, Doble, Suite)
+        Comentarios especiales (dietas, necesidades de accesibilidad Formulario de Reserva)
+
+    </h2>
+    <form action="" method="post">
+        <fieldset>
+            <legend>
+                Datos de viaje
+            </legend>
+            <div>
+                <label for="fecha">Fecha de llegada 🛬</label>
+                <input type="date" name="fecha" id="fecha">
+                <label for="fecha2">Fecha de salida 🛫</label>
+                <input type="date" name="fecha" id="fecha2">
+                <label for="huespedes">Cantidad de huespedes 🙋🏻🙋🏻🙋🏻</label>
+                <input type="number" name="huespedes" id="huespedes" min="0" max="10">
+            </div>
+        </fieldset>
+        <fieldset>
+            <legend>
+                Tipo de habitación
+            </legend>
+            <div>
+                <label for="habitaciones"></label>
+                <select name="habitaciones" id="habitaciones">
+                    <option value="">Eliga una habitación</option>
+                    <option value="individual">Individual 🛏️</option>
+                    <option value="doble">Doble 🛏️🛏️</option>
+                    <option value="suite">Suite 🛏️🛏️🛏️</option>
+                </select>
+            </div>
+        </fieldset>
+        <fieldset>
+            <legend>
+                Comentarios especiales
+            </legend>
+            <div>
+                <label for="comentario">Escribi si tienes alguna dieta especial,necesitasa algun trato especifico o
+                    quieres dejar alguna reseña 👍🏻.</label>
+            </div>
+            <div>
+                <textarea name="comentario" id="comentario" cols="55" rows="4"></textarea>
+            </div>
+            <h3>Envio del formulario</h3>
+            <input type="submit" name="enviar formulario">
+
+        </fieldset>
+    </form>
+
+</body>
+
+</html>

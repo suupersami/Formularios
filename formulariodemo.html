@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+</head>
+
+<body>
+    <h1>
+        Formulario Demo</h1>
+    <h2>
+        Solicitando gustos a un cliente
+    </h2>
+    <!--
+    Para organizar el formulario utilizaremos fieldset,
+    legend y div. Todo el formulario DEBE ir dentro de la etiqueta 
+    form
+    -->
+    <form action="" method="post">
+      <fieldset>
+        <legend>Datos Personales</legend>
+        <div>
+            <label for="nombre">Nombre</label>
+            <input type="text" name="nombre" id="nombre" required> <!--required hace el campo obligatorio-->
+            <label for="apellido">Apellido</label>
+            <input type="text" name="apellido" id="apellido">
+        </div>
+        <div>
+            <label for="email">Escriba su Email</label>
+            <input type="email" name="email" id="email">
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Gustos</legend>
+        <label for="gustos">Selecciona un gusto</label>
+        <select name="gustos" id="gustos">
+            <option value="">Selecciona un gusto</option>
+            <option value="musica">Musica</option>
+            <option value="cine">Cine</option>
+            <option value="deportes">Deportes</option>
+        </select>
+      </fieldset>
+      <input type="submit" value="Guardar">
+    </form>
+
+</body>
+
+</html>

@@ -27,6 +27,59 @@
     <label for="nacimiento">Ingrese su fecha de nacimiento</label>
     <input type="date" name="nacimiento" id="nacimiento">
 
+    <label for="comida">Comida Asado</label>
+    <input type="radio" name="comida" id="comida" value="Asado"> <!--value significa valor.-->
+    
+    <label for="pizza">Comida Pizza</label>
+    <input type="radio" name="comida" id="pizza" value="Pizza">
+
+    <label for="canelones">Comida canelones</label>
+    <input type="radio" name="comida" id="canelones" value="Canelones">
+
+    <label for="Deporte1">Patin</label>
+    <input type="checkbox" name="Deporte1" id="Deporte1" value="Patin">
+
+    <label for="Deporte2">Boxeo</label>
+    <input type="checkbox" name="Deporte2" id="Deporte2" value="Boxeo">
+    <!---Chechkbox me permite que el usuario seleccione una,ninguna o todas las opciones.-->
+
+    <label for="color">Paleta de colores</label>
+    <input type="color" name="color" id="color" value="#00ff00">
+    <!---Paleta de colores-->
+
+
+    <!--Subir Archivos-->
+    <label for="archivo">Subir un archivo</label>
+    <input type="file" name="archivo" id="archivo">
+
+    <h3>Selector de una lista desplegable</h3>
+    <p>
+        Me permite elegir un elemento en una lista de opciones
+    </p>
+    <label for="cursos">Cursos cet30</label>
+    <select name="cursos" id="cursos">
+        <option value="">Seleccione una opcion</option>
+        <option value="primero">Primero</option>
+        <option value="segundo">Segundo</option>
+        <option value="tercero">Tercero</option>
+    </select>
+
+    <h3>Texto de multiples lineas</h3>
+    <p>
+        Sirve para escribir mucho texto organizado en filas y columnas
+        Se utilizan los atributos rows y cols para definir las filas y columnas respectivamente utilizando valores enteros
+    </p>
+    <label for="comentario">Escribi un comentario</label>
+    <textarea name="comentario" id="comentario" cols="20" rows="20"></textarea>
+    <h3>Envio del formulario</h3>
+    <input type="submit" name="enviar">
+    <div>
+        <input type="text" name="colegio" id="colegio" placeholder="ingrese un colegio">
+        <!--Placeholder ubica un mensaje dentro de un input. el mensaje es una instruccion para el usuario,se ve en un tono
+        gris y al completar la entrada el valor de placeholder desaparece--->
+    </div>
+
+
     
 </body>
 </html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actividad 3</title>
+</head>
+
+<body>
+    <h1>
+        Formulario de Contacto Empresarial
+    </h1>
+    <h2>
+        Una empresa quiere un formulario de contacto para posibles clientes.
+        Utilizar por lo menos una lista y párrafo.
+        Debe solicitar:
+    </h2>
+    <h3>
+        <p> 
+            Empresa del solicitante (real) <br>
+            Página web de la empresa (real) <br>
+            Agregar imagen que represente la empresa <br>
+            Asunto del mensaje <br>
+            Mensaje detallado <br>
+            Utilizar checkbox <br>
+            Utilizar un selector de opciones <br>
+            Adjuntar archivo <br>
+            El botón Submit debe decir "Contacto"
+        </p>
+    </h3>
+    <form action="" method="post">
+        <fieldset>
+            <legend> <a href="https://www.toyota.com.ar/">Solicitud de cliente de Toyota Argentina</a></legend>
+            <div>
+            <img src="assets/imagenes/logo toyota.jpeg" alt="logo" width="150px">
+            </div>
+        </fieldset>
+        <fieldset>
+            <div>
+                <legend>Datos personales</legend>
+                <input type="text" name="nombre" id="nombre" placeholder="ingrese su nombre" required>
+                <input type="text" name="apellido" id="apellido" placeholder="ingrese su apellido" required>
+                <input type="number" name="edad" id="edad" placeholder="ingrese su edad" min="0" required>
+                <input type="number" name="dni" id="dni" placeholder="ingrese su dni" min="0" required>
+                <input type="text" name="domicilio" id="domicilio" placeholder="ingrese su calle" required>
+                <input type="number" name="altura" id="altura" placeholder="ingrese su altura" min="0" required>
+                <input type="email" name="email" id="email" placeholder="ingrese su E-mail" required>
+                <input type="number" name="numero" id="numero" placeholder="ingrese su Numero de contacto" required>
+                <select name="provincias" id="provincias" required>
+                    <option value="">¿De que provincia es?</option>
+                    <option value="jujuy">Jujuy</option>
+                    <option value="Salta">Salta</option>
+                    <option value="tucuman">Tucumán</option>
+                    <option value="catamarca">Catamarca</option>
+                    <option value="santiago del estero">Santiago del Estero</option>
+                    <option value="buenos aires">Buenos aires</option>
+                    <option value="cordoba">Cordoba</option>
+                    <option value="santa fe">Santa Fe</option>
+                    <option value="la rioja">La Rioja</option>
+                    <option value="san juan">San juan</option>
+                    <option value="san luis">San Luis</option>
+                    <option value="mendoza">Mendoza</option>
+                    <option value="entre rios">Entre ríos</option>
+                    <option value="corrientes">Corrientes</option>
+                    <option value="misiones">Misiones</option>
+                    <option value="formosa">Formosa</option>
+                    <option value="chaco">Chaco</option>
+                    <option value="neuquen">Neuquén</option>
+                    <option value="rio negro">Río Negro</option>
+                    <option value="chubut">Chubut</option>
+                    <option value="santa cruz">Santa Cruz</option>
+                    <option value="tierra del fuego">Tierra del fuego</option>
+                    <option value="la pampa">La pampa</option>
+
+                </select>
+            </div>
+        </fieldset>
+        <fieldset>
+            <div>
+                <legend>¿Que quieres hacer?</legend>
+            </div>
+            <div>
+                <label for="opcion1">Comprar</label>
+                <input type="radio" name="cliente" id="opcion1" value="comprar">
+            </div>
+            <div>
+                <label for="opcion2">Vender nuestra Marca</label>
+                <input type="radio" name="cliente" id="opcion2" value="vender">
+            </div>
+            <div>
+                <label for="opcion3">Solo cliente</label>
+                <input type="radio" name="cliente" id="opcion3" value="cliente">
+            </div>
+        </fieldset>
+        <fieldset>
+            <div>
+                <legend>¿Cual prefieres?</legend>
+            </div>
+            <div>
+                <label for="motos">Motos</label>
+                <input type="checkbox" name="opcion 1" id="motos" value="motos">
+            </div>
+            <div>
+                <label for="autos">Autos</label>
+                <input type="checkbox" name="opcion 2" id="autos" value="autos">
+            </div>
+            <div>
+                <label for="trocas">Trocas</label>
+                <input type="checkbox" name="opcion 3" id="trocas" value="trocas">
+            </div>
+        </fieldset>
+        <fieldset>
+            <div>
+                <legend>¿Tienes algun auto de nuestra marca que quieras permutar? Mandanos una foto por aqui</legend>
+            </div>
+            <div>
+                <label for="archivo">Subir un archivo</label>
+                <input type="file" name="archivo" id="archivo">
+            
+            </div>
+        </fieldset>
+        <fieldset>
+            <div>
+                <legend><h2>Ayuda al cliente</h2></legend>
+                <p>Recibimos solicitudes todos los días,su respuesta puede tardar;Dejenos un comentario de lo tiene en mente comprar,permutar o vender.</p>
+
+            </div>
+            <div>
+                <textarea name="comentario" id="comentario" cols="55" rows="4"></textarea>
+            </div>
+            <div>
+                <input type="submit" name="Contacto" value="Contacto">
+            </div>
+        </fieldset>
+    </form>
+
+</body>
+
+</html>
